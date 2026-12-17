@@ -1,6 +1,6 @@
-# Albion University Network Topology
+# Campus-Network-CISCO Project
 
-Design, implementation, and evaluation of a two-campus network topology for **Albion University** using **Cisco Packet Tracer**. The topology provides end-to-end connectivity across administrative departments, academic faculties, student labs, and internal/external servers using **VLANs**, **RIPv2**, **DHCP**, and **Static Routing**.
+Design, implementation, and evaluation of a two-campus network topology for **Campus-Network** using **Cisco Packet Tracer**. The topology provides end-to-end connectivity across administrative departments, academic faculties, student labs, and internal/external servers using **VLANs**, **RIPv2**, **DHCP**, and **Static Routing**.
 
 ---
 
